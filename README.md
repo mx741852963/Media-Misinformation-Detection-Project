@@ -3,7 +3,7 @@
 Two-stage NLP pipeline for political domain gating and fake news detection using TF-IDF, base classifiers, stacking generalization, dynamic thresholds, and an interactive .
 
 ## Architecture
-- **Stage 1 — Gatekeeper Filter:** Binary political-domain filter (`LogisticRegression` + `TF-IDF`, `saga` solver) trained on HuffPost News Category (~209,527 records) and WELFake (~72,134 records; ~63,121 cleaned rows in EDA) to isolate political text before classification[cite: 13, 20, 21, 50, 51, 62].
+- **Stage 1 — Gatekeeper Filter:** Binary political-domain filter (`LogisticRegression` + `TF-IDF`, `saga` solver) trained on HuffPost News Category (~209,527 records) and WELFake (~72,134 records; ~63,121 cleaned rows in EDA) to isolate political text before classification.
 - **Stage 2 — Hybrid Stacking Classifier:**
   - **Level-0:** `LogisticRegression`, `LinearSVC`, and `MultinomialNB` on cleaned `full_text` TF-IDF representations (source/artifact leakage removed; ~75 terms purged).
   - **Level-1 Meta-Classifier:** `LogisticRegression` (`saga`, L2) over `StandardScaler`-normalized base outputs ($z = -0.53 + 1.42 z_{\text{LR}} + 2.00 z_{\text{SVC}} + 0.38 z_{\text{NB}}$).
