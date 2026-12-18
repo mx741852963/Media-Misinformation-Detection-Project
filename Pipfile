@@ -8,16 +8,18 @@ numpy = "*"
 pandas = "*"
 matplotlib = "*"
 scikit-learn = "*"
-seaborn = "*"
 wordcloud = "*"
 plotly = "*"
 nbformat = "*"
 netron = "*"
 yellowbrick = "*"
 setuptools = "*"
+pyarrow = "*"
+joblib = "*"
+seaborn = "*"
 
 [dev-packages]
 ipykernel = "*"
 
 [requires]
-python_version = "3.14"
+python_version = "3.15"
