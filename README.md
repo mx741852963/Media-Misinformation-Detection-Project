@@ -8,7 +8,6 @@ Two-stage NLP pipeline for political domain gating and fake news detection using
   - **Level-0:** `LogisticRegression`, `LinearSVC`, and `MultinomialNB` on cleaned `full_text` TF-IDF representations (source/artifact leakage removed; ~75 terms purged).
   - **Level-1 Meta-Classifier:** `LogisticRegression` (`saga`, L2) over `StandardScaler`-normalized base outputs ($z = -0.53 + 1.42 z_{\text{LR}} + 2.00 z_{\text{SVC}} + 0.38 z_{\text{NB}}$).
 - **Decision Thresholds:** Standard (`0.5000`), Youden's $J$ (`0.4159`), and `F1-Max` (`0.5366`; asymmetric cost evaluation `cost_fp=2, cost_fn=1` yields lowest total cost at 1,402).
-- **Web Interface:** Interactive Reflex application with keyword impact breakdown, sensitivity/threshold controls, and out-of-domain gatekeeper rejection.
 
 ## Results (Test Splits)
 | Component | Accuracy | ROC-AUC | PR / AP | 95% Bootstrap CI | Notes |
