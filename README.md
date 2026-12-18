@@ -18,4 +18,3 @@ Two-stage NLP pipeline for political domain gating and fake news detection using
 ## Scope & Limitations
 - **Language & Domain:** English political news only; non-political inputs (e.g., sports/health) are filtered out rather than scored.
 - **Temporal & Source Bias:** Historical datasets (including 2016 US election coverage) require periodic retraining and leak checks.
-- **Repository Note:** Large raw CSV/JSON datasets are not bundled; see the thesis PDF (`main.pdf`) for full methodology and figures.
